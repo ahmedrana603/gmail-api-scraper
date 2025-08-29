@@ -1,0 +1,17 @@
+# Python bytecode files
+__pycache__/
+*.pyc
+
+# Google OAuth credentials (Sensitive file)
+client_secret_*.json
+token.json
+
+# VS Code config folder
+.vscode/
+
+# IDE settings
+.idea/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
